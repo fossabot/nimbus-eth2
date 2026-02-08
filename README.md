@@ -3,6 +3,7 @@
 [![Github Actions CI](https://github.com/status-im/nimbus-eth2/actions/workflows/ci.yml/badge.svg?branch=stable)](https://github.com/status-im/nimbus-eth2/actions/workflows/ci.yml?query=branch%3Astable)
 [![License: Apache](https://img.shields.io/badge/License-Apache%202.0-blue.svg)](https://opensource.org/licenses/Apache-2.0)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](https://opensource.org/licenses/MIT)
+[![FOSSA Status](https://app.fossa.com/api/projects/git%2Bgithub.com%2Falialobidm%2Fnimbus-eth2.svg?type=shield)](https://app.fossa.com/projects/git%2Bgithub.com%2Falialobidm%2Fnimbus-eth2?ref=badge_shield)
 
 [![Release](https://img.shields.io/github/v/release/status-im/nimbus-eth2)](https://github.com/status-im/nimbus-eth2/releases)
 [![Discord: Nimbus](https://img.shields.io/badge/discord-nimbus-orange.svg)](https://discord.gg/XRxWahP)
@@ -165,3 +166,6 @@ or
 * Apache License, Version 2.0: [LICENSE-APACHEv2](LICENSE-APACHEv2) or https://www.apache.org/licenses/LICENSE-2.0
 
 at your option. These files may not be copied, modified, or distributed except according to those terms.
+
+
+[![FOSSA Status](https://app.fossa.com/api/projects/git%2Bgithub.com%2Falialobidm%2Fnimbus-eth2.svg?type=large)](https://app.fossa.com/projects/git%2Bgithub.com%2Falialobidm%2Fnimbus-eth2?ref=badge_large)
